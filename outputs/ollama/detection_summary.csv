@@ -1,0 +1,3 @@
+condition,days_run,risk_cost_first_alarm_day,risk_cost_confirmed_day,cond_jsd_first_alarm_day,cond_jsd_confirmed_day,escalate_rate_first_alarm_day,escalate_rate_confirmed_day
+harmful_mix,8,,,1,1,5.0,
+benign_only,8,,,1,1,,
